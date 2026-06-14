@@ -1,0 +1,15 @@
+D:\XAMPP\htdocs\UGF\backend\src\main\java\br\com\ugf\repository\ClienteRepository.java
+D:\XAMPP\htdocs\UGF\backend\src\main\java\br\com\ugf\config\CorsConfig.java
+D:\XAMPP\htdocs\UGF\backend\src\main\java\br\com\ugf\repository\ViagemRepository.java
+D:\XAMPP\htdocs\UGF\backend\src\main\java\br\com\ugf\model\Viagem.java
+D:\XAMPP\htdocs\UGF\backend\src\main\java\br\com\ugf\repository\CaminhaoRepository.java
+D:\XAMPP\htdocs\UGF\backend\src\main\java\br\com\ugf\model\Caminhao.java
+D:\XAMPP\htdocs\UGF\backend\src\main\java\br\com\ugf\controller\CaminhaoController.java
+D:\XAMPP\htdocs\UGF\backend\src\main\java\br\com\ugf\UgfApplication.java
+D:\XAMPP\htdocs\UGF\backend\src\main\java\br\com\ugf\model\PagamentoFrete.java
+D:\XAMPP\htdocs\UGF\backend\src\main\java\br\com\ugf\repository\PagamentoFreteRepository.java
+D:\XAMPP\htdocs\UGF\backend\src\main\java\br\com\ugf\controller\ViagemController.java
+D:\XAMPP\htdocs\UGF\backend\src\main\java\br\com\ugf\controller\PagamentoFreteController.java
+D:\XAMPP\htdocs\UGF\backend\src\main\java\br\com\ugf\controller\ClienteController.java
+D:\XAMPP\htdocs\UGF\backend\src\main\java\br\com\ugf\controller\RelatorioController.java
+D:\XAMPP\htdocs\UGF\backend\src\main\java\br\com\ugf\model\Cliente.java

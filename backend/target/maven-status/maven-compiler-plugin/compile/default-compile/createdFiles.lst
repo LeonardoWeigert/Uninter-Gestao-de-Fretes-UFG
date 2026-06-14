@@ -1,0 +1,15 @@
+br\com\ugf\controller\CaminhaoController.class
+br\com\ugf\repository\ClienteRepository.class
+br\com\ugf\UgfApplication.class
+br\com\ugf\repository\CaminhaoRepository.class
+br\com\ugf\config\CorsConfig.class
+br\com\ugf\controller\RelatorioController.class
+br\com\ugf\controller\PagamentoFreteController.class
+br\com\ugf\model\PagamentoFrete.class
+br\com\ugf\repository\PagamentoFreteRepository.class
+br\com\ugf\model\Caminhao.class
+br\com\ugf\model\Cliente.class
+br\com\ugf\controller\ViagemController.class
+br\com\ugf\model\Viagem.class
+br\com\ugf\repository\ViagemRepository.class
+br\com\ugf\controller\ClienteController.class
